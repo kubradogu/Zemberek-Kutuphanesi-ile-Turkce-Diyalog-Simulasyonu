@@ -1,0 +1,9 @@
+{
+  "rules": [
+    {"pattern": "YARDIM", "response": "Şu an selamlaşma, basit sorular ve kayıtlı cevaplar verebiliyorum."},
+    {"pattern": "NE YAPABILIRSIN", "response": "Kural tabanlı cevap + veritabanından cevap döndürebilirim."},
+    {"pattern": "GULE GULE", "response": "Görüşürüz! Hoşçakal."},
+    {"pattern": "HOSCakal", "response": "Hoşçakal! Tekrar beklerim."}
+  ]
+}
+

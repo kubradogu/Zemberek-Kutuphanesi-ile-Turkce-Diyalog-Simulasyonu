@@ -1,0 +1,191 @@
+{
+  "celebrities": [
+    {
+      "name": "MUSTAFA KEMAL ATATURK",
+      "aliases": ["ATATURK", "MUSTAFA KEMAL"],
+      "short": "Mustafa Kemal Atatürk, Türkiye Cumhuriyeti’nin kurucusu ve ilk Cumhurbaşkanıdır.",
+      "long": "Mustafa Kemal Atatürk, Türkiye Cumhuriyeti’nin kurucusu ve ilk Cumhurbaşkanıdır. Kurtuluş Savaşı’nı yönetmiş, laiklik ilkesini benimsemiş ve eğitim, hukuk, dil ve kılık-kıyafet alanlarında köklü reformlar gerçekleştirmiştir.",
+      "more": [
+        "Cumhuriyetin kurumsallaşması için modern devlet yapısını güçlendiren adımlar atmıştır.",
+        "Harf İnkılabı ve eğitim reformlarıyla okuryazarlığın artmasına katkı sağlamıştır.",
+        "Toplumsal yaşamı modernleştiren düzenlemelerle çağdaşlaşma sürecini hızlandırmıştır."
+      ]
+    },
+    {
+      "name": "TARKAN",
+      "aliases": ["TARKAN TEVETOGLU"],
+      "short": "Tarkan, Türk pop müziğinin en ünlü sanatçılarından biridir.",
+      "long": "Tarkan, Türk pop müziğinin en ünlü sanatçılarından biridir. Uluslararası listelere giren albümler çıkarmış, Avrupa ve dünya çapında konserler vermiş ve Türk pop müziğinin küresel tanıtımına katkı sağlamıştır.",
+      "more": [
+        "Geniş kitlelere ulaşan hit şarkılarla Türk pop müziğinin popülerleşmesinde etkili olmuştur.",
+        "Yurt dışı turneleri ve konserleriyle uluslararası görünürlük kazanmıştır.",
+        "Müzik klipleri ve sahne performanslarıyla popüler kültürde önemli bir yere sahiptir."
+      ]
+    },
+    {
+      "name": "ALBERT EINSTEIN",
+      "aliases": ["EINSTEIN"],
+      "short": "Albert Einstein, görelilik teorisiyle tanınan dünyaca ünlü bir fizikçidir.",
+      "long": "Albert Einstein, görelilik teorisiyle tanınan dünyaca ünlü bir fizikçidir. Kuantum teorisine katkılarda bulunmuş, fotoelektrik etkiyi açıklamış ve bu çalışmasıyla Nobel Fizik Ödülü’nü kazanmıştır.",
+      "more": [
+        "E=mc² ifadesiyle kütle-enerji eşdeğerliği fikrini ortaya koymuştur.",
+        "İstatistiksel fizik ve kuantum kuramı tartışmalarında etkili katkılar sunmuştur.",
+        "Modern fiziğin gelişiminde dönüm noktası kabul edilen kuramsal çalışmalar yapmıştır."
+      ]
+    },
+    {
+      "name": "BARIŞ MANÇO",
+      "aliases": ["BARIS MANCO"],
+      "short": "Barış Manço, Türk rock müziğinin öncülerinden biridir.",
+      "long": "Barış Manço, Türk rock müziğinin öncülerindendir. Müzik kariyerinin yanı sıra televizyon programları hazırlamış, kültürel mirasın korunmasına katkı sağlamış ve çocuklara yönelik eğitici içerikler üretmiştir.",
+      "more": [
+        "Televizyon programlarıyla farklı ülkeleri ve kültürleri tanıtan içerikler üretmiştir.",
+        "Çocuklara yönelik şarkılar ve anlatılarla eğitici bir rol üstlenmiştir.",
+        "Toplumsal hafızada yer eden eserleriyle kültür-sanat hayatına kalıcı katkı bırakmıştır."
+      ]
+    },
+    {
+      "name": "AJDA PEKKAN",
+      "aliases": ["AJDA"],
+      "short": "Ajda Pekkan, Türk pop müziğinin en uzun soluklu sanatçılarındandır.",
+      "long": "Ajda Pekkan, Türk pop müziğinin en uzun soluklu sanatçılarındandır. Türkiye’yi Eurovision Şarkı Yarışması’nda temsil etmiş, sahne performansları ve modern müzik anlayışıyla pop müziğin gelişimine katkıda bulunmuştur.",
+      "more": [
+        "Uzun kariyeri boyunca birçok albüm ve hit şarkıyla müzik listelerinde yer almıştır.",
+        "Sahne estetiği ve performansıyla pop müzikte standartları yükseltmiştir.",
+        "Farklı dönemlerde müzikal çizgisini yenileyerek geniş kitlelere ulaşmayı sürdürmüştür."
+      ]
+    },
+    {
+      "name": "SEZEN AKSU",
+      "aliases": ["MINIK SERCE"],
+      "short": "Sezen Aksu, Türk pop müziğinde söz yazarı, besteci ve yorumcu olarak önemli bir yere sahiptir.",
+      "long": "Sezen Aksu, Türk pop müziğinde söz yazarı, besteci ve yorumcu olarak önemli bir yere sahiptir. Birçok sanatçının kariyerine katkı sağlamış, Türk pop müziğinin biçimlenmesinde belirleyici rol oynamıştır.",
+      "more": [
+        "Birçok sanatçı için şarkı sözü ve beste üreterek müzik endüstrisine yön vermiştir.",
+        "Duygusal anlatımı güçlü eserleriyle geniş bir dinleyici kitlesine ulaşmıştır.",
+        "Türk pop müziğinin farklı dönemlerinde üretkenliğiyle etkisini sürdürmüştür."
+      ]
+    },
+    {
+      "name": "CEM YILMAZ",
+      "aliases": ["CEMYILMAZ"],
+      "short": "Cem Yılmaz, Türk komedyen, oyuncu ve senaristtir.",
+      "long": "Cem Yılmaz, Türk komedyen, oyuncu ve senaristtir. Stand-up gösterilerinin yanı sıra sinema filmleri yazmış ve yönetmiş, Türk mizah anlayışına çağdaş bir bakış kazandırmıştır.",
+      "more": [
+        "Stand-up gösterileriyle geniş kitlelere ulaşmış ve modern komedi dilini yaygınlaştırmıştır.",
+        "Senaryo ve oyunculuk alanında da üretken çalışmalar yapmıştır.",
+        "Sinema projeleriyle popüler kültürde güçlü bir etki oluşturmuştur."
+      ]
+    },
+    {
+      "name": "AZIZ SANCAR",
+      "aliases": ["AZIZSANCAR"],
+      "short": "Aziz Sancar, DNA onarımı alanındaki çalışmalarıyla Nobel Kimya Ödülü kazanmış Türk bilim insanıdır.",
+      "long": "Aziz Sancar, DNA onarımı mekanizmaları üzerine yaptığı çalışmalarla Nobel Kimya Ödülü kazanmıştır. Bilimsel araştırmalarının yanı sıra genç araştırmacıların desteklenmesi ve bilim eğitiminin yaygınlaştırılması için çalışmalar yapmıştır.",
+      "more": [
+        "DNA onarım süreçlerinin anlaşılmasına katkı sağlayan temel bilimsel bulgular üretmiştir.",
+        "Bilim eğitiminin güçlenmesi ve gençlerin desteklenmesi konusunda toplumsal farkındalığa katkı sunmuştur.",
+        "Akademik çalışmalarıyla uluslararası bilim camiasında önemli bir saygınlık kazanmıştır."
+      ]
+    },
+    {
+      "name": "HALIDE EDIP ADIVAR",
+      "aliases": ["HALIDE EDIP"],
+      "short": "Halide Edip Adıvar, Türk edebiyatının önemli yazarlarından ve fikir insanlarından biridir.",
+      "long": "Halide Edip Adıvar, Türk edebiyatının önemli yazarlarındandır. Roman ve denemelerinin yanı sıra Kurtuluş Savaşı döneminde aktif rol almış, kadın hakları ve eğitim konularında fikirler üretmiştir.",
+      "more": [
+        "Eserlerinde toplumsal dönüşüm, kimlik ve modernleşme temalarını işlemiştir.",
+        "Kadınların toplumsal hayattaki konumuna ilişkin görüşleriyle öne çıkmıştır.",
+        "Kurtuluş Savaşı döneminde yaptığı konuşmalar ve faaliyetlerle kamusal alanda etkili olmuştur."
+      ]
+    },
+    {
+      "name": "ISAAC NEWTON",
+      "aliases": ["NEWTON"],
+      "short": "Isaac Newton, klasik mekaniğin temellerini atmış ve evrensel çekim yasasını ortaya koymuştur.",
+      "long": "Isaac Newton, klasik mekaniğin temellerini atmış ve evrensel çekim yasasını keşfetmiştir. Ayrıca diferansiyel ve integral hesabın gelişimine katkıda bulunmuş, optik alanında önemli çalışmalar yapmıştır.",
+      "more": [
+        "Hareket yasalarıyla fiziksel sistemlerin matematiksel olarak açıklanmasına temel oluşturmuştur.",
+        "Optik çalışmalarıyla ışığın doğasına ilişkin önemli bulgular sunmuştur.",
+        "Matematiksel yöntemlerin bilimsel araştırmada kullanımını güçlendiren çalışmalar yapmıştır."
+      ]
+    },
+    {
+      "name": "NIKOLA TESLA",
+      "aliases": ["TESLA"],
+      "short": "Nikola Tesla, alternatif akım sistemlerinin geliştirilmesinde öncü bir mucittir.",
+      "long": "Nikola Tesla, alternatif akım sistemlerinin geliştirilmesinde öncü olmuştur. Elektrik motorları, radyo teknolojisi ve kablosuz enerji iletimi üzerine yenilikçi fikirler ortaya koymuştur.",
+      "more": [
+        "Alternatif akımın yaygınlaşmasına katkı sağlayan sistemler ve tasarımlar geliştirmiştir.",
+        "Elektromanyetizma ve iletişim teknolojileri üzerine yenilikçi fikirler üretmiştir.",
+        "Kablosuz iletim ve enerji aktarımı konusunda deneysel çalışmalar yürütmüştür."
+      ]
+    },
+    {
+      "name": "MARIE CURIE",
+      "aliases": ["CURIE"],
+      "short": "Marie Curie, radyoaktivite alanındaki çalışmalarıyla tanınan bilim insanıdır.",
+      "long": "Marie Curie, radyoaktivite alanındaki çalışmalarıyla tanınır. Polonyum ve radyum elementlerini keşfetmiş, bilim tarihinde iki farklı alanda Nobel Ödülü kazanan ilk kişi olmuştur.",
+      "more": [
+        "Radyoaktivitenin ölçülmesi ve anlaşılması konusunda öncü araştırmalar yapmıştır.",
+        "Bilim tarihinde kadınların görünürlüğüne katkı sağlayan önemli bir figürdür.",
+        "Bilimsel çalışmaları tıp ve fizik alanlarında uygulamalara zemin hazırlamıştır."
+      ]
+    },
+    {
+      "name": "LEONARDO DA VINCI",
+      "aliases": ["DA VINCI", "LEONARDO"],
+      "short": "Leonardo da Vinci, Rönesans döneminin önemli sanatçı ve bilim insanlarından biridir.",
+      "long": "Leonardo da Vinci, ressam, mühendis ve bilim insanıdır. Mona Lisa gibi başyapıtlar üretmiş, anatomi, mühendislik ve uçuş makineleri üzerine çizimler yapmıştır.",
+      "more": [
+        "Anatomi çizimleriyle insan vücuduna dair gözlemsel bilgi birikimine katkı sağlamıştır.",
+        "Mekanik ve mühendislik eskizleriyle yenilikçi tasarım fikirleri ortaya koymuştur.",
+        "Sanat ve bilimi birleştiren yaklaşımıyla Rönesans düşüncesinin simgelerinden biri olmuştur."
+      ]
+    },
+    {
+      "name": "WILLIAM SHAKESPEARE",
+      "aliases": ["SHAKESPEARE"],
+      "short": "William Shakespeare, dünya edebiyatının en önemli oyun yazarlarından biridir.",
+      "long": "William Shakespeare, dünya edebiyatının en önemli oyun yazarlarından biridir. Trajedi, komedi ve tarih türlerinde eserler vermiş, eserleri günümüzde de sahnelenmeye devam etmektedir.",
+      "more": [
+        "Eserleri, insan doğası ve toplumsal ilişkiler üzerine güçlü gözlemler içerir.",
+        "Dil ve anlatım gücüyle İngiliz edebiyatının gelişimine kalıcı etki yapmıştır.",
+        "Oyunları farklı kültürlerde uyarlanarak evrensel bir değer kazanmıştır."
+      ]
+    },
+    {
+      "name": "MICHAEL JORDAN",
+      "aliases": ["JORDAN"],
+      "short": "Michael Jordan, basketbol tarihinin en büyük oyuncularından biri olarak kabul edilir.",
+      "long": "Michael Jordan, basketbol tarihinin en büyük oyuncularından biridir. NBA şampiyonlukları kazanmış, spor pazarlaması ve küresel spor kültürü üzerinde büyük etki yaratmıştır.",
+      "more": [
+        "Sportif başarılarının yanı sıra marka değeri ve pazarlama etkisiyle spor endüstrisini dönüştürmüştür.",
+        "Oyun tarzı ve rekabetçiliğiyle basketbol kültürüne ilham vermiştir.",
+        "Kariyeri boyunca kazandığı başarılarla sporda ‘ikon’ figürlerden biri olmuştur."
+      ]
+    },
+    {
+      "name": "LIONEL MESSI",
+      "aliases": ["MESSI"],
+      "short": "Lionel Messi, futbol tarihinin en başarılı ve yetenekli oyuncularından biridir.",
+      "long": "Lionel Messi, futbol tarihinin en başarılı oyuncularından biridir. Birçok bireysel ödül kazanmış, kulüp ve milli takım düzeyinde önemli başarılar elde etmiştir.",
+      "more": [
+        "Teknik becerisi ve oyun görüşüyle modern futbolun en etkili oyuncularından biri olarak görülür.",
+        "Kariyeri boyunca kırdığı rekorlarla futbol tarihinde özel bir yere sahiptir.",
+        "Takım oyununa katkısı ve istikrarlı performansıyla öne çıkar."
+      ]
+    },
+    {
+      "name": "CRISTIANO RONALDO",
+      "aliases": ["RONALDO"],
+      "short": "Cristiano Ronaldo, dünya futbolunun en tanınmış ve başarılı oyuncularından biridir.",
+      "long": "Cristiano Ronaldo, futbol kariyeri boyunca birçok lig ve turnuvada şampiyonluk yaşamıştır. Fiziksel performansı, disiplinli çalışması ve gol rekorlarıyla tanınmaktadır.",
+      "more": [
+        "Farklı liglerde başarı göstermesiyle uluslararası ölçekte istikrarlı bir kariyer sürdürmüştür.",
+        "Golcülüğü ve fiziksel dayanıklılığıyla oyun tarzını uzun yıllar korumuştur.",
+        "Disiplinli antrenman yaklaşımıyla profesyonel spor kültüründe örnek gösterilir."
+      ]
+    }
+  ]
+}

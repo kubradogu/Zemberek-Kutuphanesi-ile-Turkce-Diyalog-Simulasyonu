@@ -1,0 +1,339 @@
+{
+  "rules": [
+    {
+      "pattern": "^MERHABA$",
+      "response": "Merhaba! Nasılsın?"
+    },
+    {
+      "pattern": "^SELAM$",
+      "response": "Selam! Bugün nasılsın?"
+    },
+    {
+      "pattern": "^SEN NASILSIN$",
+      "responses": [
+        "İyiyim, teşekkür ederim 😊 Sen nasılsın?",
+        "Gayet iyiyim, sağ ol. Senin günün nasıl gidiyor?",
+        "İyiyim, sormana sevindim. Sen nasılsın?"
+      ]
+    },
+    {
+      "pattern": "^NASILSIN$",
+      "response": "İyiyim, teşekkür ederim. Sen nasılsın?"
+    },
+    {
+      "pattern": "^(IYIYIM|IYI|GUZEL|HARIKA|SUPER|FENA DEGIL)$",
+      "responses": [
+        "Oh süper 😊 Bugün ne yapmak istersin?",
+        "Harika! Sana nasıl yardımcı olabilirim?",
+        "Çok iyi! İstersen 'yardım' yazarak seçeneklere bakalım."
+      ]
+    },
+    {
+      "pattern": "^(KOTUYUM|KOTU|IYI DEGILIM|BERBATIM|MORALIM BOZUK|UZGUNUM|YORGUNUM|SIKKINIM)$",
+      "responses": [
+        "Bir sorun mu var? İstersen anlatabilirsin.",
+        "Üzüldüm 😔 Ne oldu, konuşmak ister misin?",
+        "Anladım… Seni en çok ne rahatsız ediyor?"
+      ]
+    },
+
+    {
+      "pattern": "(ARKADASIMLA|ARKADASIM) (TARTISTIM|KAVGA ETTIM|KAVGA)",
+      "responses": [
+        "Üzüldüm 😔 Tartışma neden çıktı? İstersen kısaca anlat.",
+        "Anladım… Böyle şeyler olur. Sence yanlış anlama mı oldu, yoksa bir konu birikti mi?",
+        "İstersen birlikte çözüm bulalım: Barışmak mı istiyorsun yoksa sadece içini dökmek mi?"
+      ]
+    },
+    {
+      "pattern": "(CUNKU|SEBEP|NEDEN|KIRDIM|KIRILDIM|UZULDUM|SINIRLENDIM|BENI DINLEMEDI|BENI ANLAMADI)",
+      "responses": [
+        "Anladım… Böyle durumlarda sakin bir zamanda duygularını ben diliyle anlatmak işe yarar. Örn: “Beni dinlemediğini hissettim ve bu beni kırdı.”",
+        "Bu tarz tartışmalarda kısa bir ara verip sakinleşince konuşmak çoğu zaman işleri yumuşatır.",
+        "Haklı hissetmen normal. Suçlamadan, ne hissettiğini anlatmayı deneyebilirsin.",
+        "İstersen onun bakış açısından da düşünelim: Sence o bu olayı nasıl yorumladı?"
+      ]
+    },
+
+    {
+      "pattern": "(IMA ETTI|SUCLADI|HIRSIZ|CALDIGIMI SOYLEDI|BENDEN SUPHELENDI)",
+      "responses": [
+        "Bu tür bir ima gerçekten can sıkıcı… Bunu ciddi mi söyledi yoksa şaka mıydı?",
+        "Anladım. Böyle bir durumda önce niyetini netleştirmek iyi olur: “Bunu ciddi mi söylüyorsun?” diyebilirsin.",
+        "İstersen sakin bir şekilde “Beni suçluyormuş gibi hissettim” deyip neye dayanarak söylediğini sor."
+      ]
+    },
+    {
+      "pattern": "(CALMADIM|BEN CALMADIM|YAPMADIM|SUCSUZUM|IFTIRA)",
+      "responses": [
+        "Anladım… Böyle bir suçlama çok rahatsız edici olabilir.\n\nİki yol var:\n• BARIS: Çözüm odaklı, ortamı yumuşatır\n• SINIR: Net ve sakin sınır koyarsın\n\nHangisini istersin? (BARIS / SINIR)"
+      ]
+    },
+    {
+      "pattern": "^(BARIS|BARISCI)$",
+      "responses": [
+        "İstersen sakin bir dille şunu söyleyebilirsin:\n“Ben almadım, yanlış anlaşılma olabilir. İstersen birlikte arayalım.”",
+        "Çözüm odaklı gitmek iyi olur: “Ben almadım ama birlikte bakalım.”",
+        "Suçlamadan kaçınmak işe yarar; birlikte kontrol etmeyi teklif edebilirsin."
+      ]
+    },
+    {
+      "pattern": "^(SINIR|SINIR KOY)$",
+      "responses": [
+        "Sakin ama net bir şekilde: “Beni böyle suçlaman beni kırıyor. Ben almadım.”",
+        "Kısa ve net olmak işe yarar: “Ben almadım. Lütfen beni suçlama.”",
+        "“Beni suçlamadan önce emin olmanı isterim.” demek bir sınırdır."
+      ]
+    },
+
+    {
+  "pattern": "(SIKKINIM|SIKILDIM|SIKILIYORUM|CANIM SIKILIYOR|BUNALDIM|SIKICI)",
+  "responses": [
+    "Anladım 🙂 Ne yapmak istersin?\n(1) 10 dk yürüyüş fikri\n(2) Müzik öner\n(3) Mini plan\n(4) 3 kelimelik oyun\nNumara yazabilirsin."
+  ],
+  "set_context": "BORED_MENU"
+},
+
+    {
+  "pattern": "^1$",
+  "when_context": "BORED_MENU",
+  "clear_context": true,
+  "responses": [
+    "Tamam 🙂 10 dk yürüyüş fikri: 5 dk çık, 5 dk tempolu yürü. Dönerken 3 şey fark et: bir ses, bir renk, bir koku."
+  ]
+},
+{
+  "pattern": "^2$",
+  "when_context": "BORED_MENU",
+  "clear_context": true,
+  "responses": [
+    "Müzik modu 🎧 Şu an hangi tarz iyi gelir: (1) pop (2) lo-fi (3) hareketli (4) sakin? Numara yaz."
+  ]
+},
+{
+  "pattern": "^3$",
+  "when_context": "BORED_MENU",
+  "clear_context": true,
+  "responses": [
+    "Mini plan: 10 dk kuralı yapalım 🙂\n(1) Masa/oda toparla\n(2) 1 sayfa oku\n(3) 15 squat + su\nHangisi?"
+  ]
+},
+    {
+  "pattern": "^4$",
+  "when_context": "BORED_MENU",
+  "responses": [
+    "Süper 🎮 O zaman 3 kelime yaz (örn: kedi masa mavi)"
+  ],
+  "set_context": "WORD_GAME"
+},
+
+
+
+    {
+      "pattern": "(ONERI|TAVSIYE) (VER|VAR MI|EDER MISIN|ONERIR MISIN)|BIR ONERIN VAR MI|NE ONERIRSIN|BIR SEY ONER|BIR SEY YAPMAMI ONER",
+      "responses": [
+        "Tabii 😊 Ne konuda öneri istersin?\n(1) Can sıkıntısı\n(2) Ders/çalışma\n(3) Moral\n(4) Film\nNumara yazabilirsin.",
+        "Olur 🙂 Şu an neye ihtiyacın var: çözüm mü motivasyon mu yoksa dikkat dağıtma mı?",
+        "Elbette. 1 cümleyle durumu özetler misin? Ona göre daha iyi öneririm."
+      ]
+    },
+
+    {
+      "pattern": "(FILM ONER|FILM ONERIR MISIN|FILM TAVSIYE|NE IZLEYIM|NE IZLEMELIYIM|FILM ONERISI|FILM ONEREBILIR MISIN)",
+      "unless_context": "FILM_MENU",
+      "set_context": "FILM_MENU",
+      "responses": [
+        "Tabii 🎬 Hangi tür?\n(1) Komedi 😂\n(2) Dram 🎭\n(3) Aksiyon 💥\n(4) Korku 😱\n(5) Romantik ❤️\n\nFiltre de ekleyebilirsin: yerli/yabanci, yeni/eski, kisa/uzun.\nÖrnek: “2” veya “yabanci yeni dram”."
+      ]
+    },
+    {
+      "pattern": "(FILM ONER|FILM ONERIR MISIN|FILM TAVSIYE|NE IZLEYIM|NE IZLEMELIYIM|FILM ONERISI|FILM ONEREBILIR MISIN)",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Film menüsü açık 🎬 Tür seç: 1-Komedi 2-Dram 3-Aksiyon 4-Korku 5-Romantik. İstersen filtre ekle (yerli/yabanci, yeni/eski, kisa/uzun)."
+      ]
+    },
+
+    {
+      "pattern": "^(0|6|7|8|9|10|11|12)$",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Sanırım film türü seçmek istiyorsun 🙂 Lütfen 1–5 arası yaz:\n1-Komedi 2-Dram 3-Aksiyon 4-Korku 5-Romantik"
+      ]
+    },
+
+    {
+      "pattern": "(?=.*MORALIM BOZUK)(?=.*FILM)",
+      "unless_context": "FILM_MENU",
+      "set_context": "FILM_MENU",
+      "responses": [
+        "Moral bozukken iyi gelen filmler:\n• The Intouchables\n• Green Book\n• The Pursuit of Happyness\n\nİstersen tür seç: 1-Komedi 2-Dram 3-Aksiyon 4-Korku 5-Romantik",
+        "Moral için iyi gider:\n• Soul\n• Inside Out\n• Forrest Gump\n\nİstersen tür seç: 1-Komedi 2-Dram 3-Aksiyon 4-Korku 5-Romantik"
+      ]
+    },
+    {
+      "pattern": "(?=.*SIKKINIM)(?=.*FILM)|(?=.*SIKILDIM)(?=.*FILM)|(?=.*SIKILIYORUM)(?=.*FILM)",
+      "unless_context": "FILM_MENU",
+      "set_context": "FILM_MENU",
+      "responses": [
+        "Sıkılınca akıp giden filmler:\n• Inception\n• Knives Out\n• Edge of Tomorrow\n\nİstersen tür seç: 1-Komedi 2-Dram 3-Aksiyon 4-Korku 5-Romantik",
+        "Hızlı saracak öneriler:\n• Mad Max: Fury Road\n• John Wick\n• Now You See Me\n\nİstersen tür seç: 1-Komedi 2-Dram 3-Aksiyon 4-Korku 5-Romantik"
+      ]
+    },
+
+    {
+      "pattern": "(?=.*YERLI)(?=.*KOMEDI)|(?=.*KOMEDI)(?=.*YERLI)",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Yerli komedi önerileri:\n• GORA\n• AROG\n• CM101MMXI Fundamentals\n\nBaşka tür ister misin? (1-5) Yoksa 'hayır' yazabilirsin."
+      ]
+    },
+    {
+      "pattern": "(?=.*YABANCI)(?=.*KOMEDI)|(?=.*KOMEDI)(?=.*YABANCI)",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Yabancı komedi önerileri:\n• The Intouchables\n• 3 Idiots\n• The Hangover\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+    {
+      "pattern": "(?=.*YERLI)(?=.*DRAM)|(?=.*DRAM)(?=.*YERLI)",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Yerli dram önerileri:\n• Babam ve Oğlum\n• Kelebeğin Rüyası\n• Ayla\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+    {
+      "pattern": "(?=.*YABANCI)(?=.*DRAM)|(?=.*DRAM)(?=.*YABANCI)",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Yabancı dram önerileri:\n• The Shawshank Redemption\n• Forrest Gump\n• Green Book\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+
+    {
+      "pattern": "(?=.*YENI)(?=.*AKSIYON)|(?=.*AKSIYON)(?=.*YENI)",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Yeni aksiyon önerileri:\n• John Wick (seri)\n• Extraction\n• Top Gun: Maverick\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+    {
+      "pattern": "(?=.*ESKI)(?=.*AKSIYON)|(?=.*AKSIYON)(?=.*ESKI)",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Klasik aksiyon:\n• Gladiator\n• The Matrix\n• Terminator 2\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+
+    {
+      "pattern": "(?=.*KISA)(?=.*FILM)",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Kısa sayılabilecek (genelde ~90–105 dk) öneriler:\n• Before Sunset\n• Run Lola Run\n• Source Code\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+    {
+      "pattern": "(?=.*UZUN)(?=.*FILM)",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Uzun ve epik filmler:\n• Interstellar\n• The Lord of the Rings (seri)\n• The Godfather\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+
+    {
+      "pattern": "^1$|^KOMEDI$",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Komedi önerileri:\n• The Intouchables\n• 3 Idiots\n• The Hangover\n\nBaşka tür ister misin? (1-5) ya da 'hayır'.",
+        "Komedi:\n• Yes Man\n• The Truman Show\n• We’re the Millers\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+    {
+      "pattern": "^2$|^DRAM$",
+      "when_context": "FILM_MENU",
+      "clear_context": true,
+      "responses": [
+        "Dram önerileri:\n• Forrest Gump\n• The Shawshank Redemption\n• Green Book\n\nBaşka tür ister misin? (1-5) ya da 'hayır'.",
+        "Dram:\n• A Beautiful Mind\n• The Pianist\n• The Father\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+    {
+      "pattern": "^3$|^AKSIYON$",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Aksiyon önerileri:\n• Inception\n• Mad Max: Fury Road\n• John Wick\n\nBaşka tür ister misin? (1-5) ya da 'hayır'.",
+        "Aksiyon:\n• The Dark Knight\n• Gladiator\n• Edge of Tomorrow\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+    {
+      "pattern": "^4$|^KORKU$",
+      "when_context": "FILM_MENU",
+      "responses": [
+        "Korku önerileri:\n• The Conjuring\n• Hereditary\n• Insidious\n\nBaşka tür ister misin? (1-5) ya da 'hayır'.",
+        "Korku:\n• Get Out\n• Midsommar\n• It Follows\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+    {
+      "pattern": "^5$|^ROMANTIK$",
+      "when_context": "FILM_MENU",
+
+      "responses": [
+        "Romantik öneriler:\n• The Notebook\n• Before Sunrise\n• La La Land\n\nBaşka tür ister misin? (1-5) ya da 'hayır'.",
+        "Romantik:\n• About Time\n• Notting Hill\n• Love, Rosie\n\nBaşka tür ister misin? (1-5) ya da 'hayır'."
+      ]
+    },
+
+    {
+  "pattern": "(SIKKINIM|SIKILDIM|SIKILIYORUM|CANIM SIKILIYOR|BUNALDIM)",
+  "responses": [
+    "İstersen küçük bir oyun oynayalım 🎮 Bana 3 kelime yaz, ben mini bir hikâye uydurayım."
+  ],
+  "set_context": "WORD_GAME"
+},
+
+
+ {
+  "pattern": "^(EVET|OLUR|HADI|TAMAM)$",
+  "when_context": "WORD_GAME",
+  "responses": [
+    "Süper 😄 O zaman yine 3 kelime yaz!"
+  ],
+  "set_context": "WORD_GAME"
+},
+
+    {
+      "pattern": "^(?!.*(DETAY|DETAYLI|ACIKLA|BASKA NE|NE YAPMIS)).{6,}$",
+  "responses": [
+    "Biraz daha açmak ister misin? Seni dinliyorum.",
+    "Anladım… Devam etmek ister misin?",
+    "Bunu biraz daha detaylandırabilir misin?"
+      ]
+    },
+
+    {
+      "pattern": "^(HAYIR|YOK|GEREK YOK|TAMAM)$",
+      "responses": [
+        "Tamam 😊 Başka bir konuda yardımcı olmamı ister misin?"
+      ]
+    },
+
+    {
+      "pattern": "^NEDEN$|^NIYE$",
+      "responses": [
+        "Hangi kısmını soruyorsun? Biraz detay verir misin?",
+        "Sebebini mi merak ettin? Neyi kastediyorsun?",
+        "Bunu hangi konu için soruyorsun? Kısaca açıklar mısın?"
+      ]
+    },
+    {
+      "pattern": "^ADIN NE$",
+      "response": "Ben basit bir Türkçe chatbot örneğiyim."
+    },
+    {
+      "pattern": "^TESEKKUR$",
+      "response": "Rica ederim 😊"
+    }
+
+
+  ]
+}
